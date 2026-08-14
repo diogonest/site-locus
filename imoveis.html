@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imóveis por Temporada em Guarapari — Coleção Locus</title>
+  <meta name="description" content="Explore a seleção exclusiva de acomodações por temporada da Locus em Guarapari. Design Japandi, padrão hotelaria 5 estrelas e reserva direta no Airbnb.">
+  <meta name="keywords" content="imoveis guarapari, airbnb guarapari, aluguel por temporada guarapari, flats guarapari, coberturas guarapari, locus imoveis">
+  <meta name="author" content="Locus Gestão Imobiliária">
+  <meta property="og:title" content="Coleção de Imóveis Locus — Guarapari">
+  <meta property="og:description" content="Descubra refúgios exclusivos em Guarapari com estética Japandi e padrão 5 estrelas.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amaranth:wght@400;700&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="sections.css">
+</head>
+<body class="page-imoveis">
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Locus — Início">
+        <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 8 L20 18 M16 14 L20 18 L24 14 M17 20 C17 20 14 22 14 25 C14 28.3 16.7 31 20 31 C23.3 31 26 28.3 26 25 C26 22 23 20 23 20 L17 20 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="nav__logo-text">Locus</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="index.html#quem-somos" class="nav__link">Quem Somos</a></li>
+        <li><a href="index.html#servicos" class="nav__link">Serviços</a></li>
+        <li><a href="index.html#para-quem" class="nav__link">Para Quem</a></li>
+        <li><a href="index.html#depoimentos" class="nav__link">Depoimentos</a></li>
+        <li><a href="index.html#parceiros" class="nav__link">Parceiros</a></li>
+        <li><a href="imoveis.html" class="nav__link nav__link--active" aria-current="page">Imóveis</a></li>
+        <li><a href="index.html#contato" class="nav__link nav__link--cta">Avalie seu Imóvel</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header / Hero -->
+  <header class="imoveis-hero">
+    <div class="imoveis-hero__bg"></div>
+    <div class="container">
+      <div class="imoveis-hero__content reveal">
+        <div class="breadcrumb">
+          <a href="index.html" class="breadcrumb__link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            Início
+          </a>
+          <span class="breadcrumb__sep">/</span>
+          <span class="breadcrumb__current">Coleção de Imóveis</span>
+        </div>
+        <span class="section-label">Coleção Locus</span>
+        <h1 class="imoveis-hero__title">Seu refúgio exclusivo<br>em <em>Guarapari</em>.</h1>
+        <p class="imoveis-hero__subtitle">Curadoria refinada de acomodações por temporada. Estética Japandi, conforto absoluto e reserva garantida via Airbnb.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Properties Grid Section -->
+  <main class="section section--imoveis-catalog" id="catalogo">
+    <div class="container--wide">
+      <div class="imoveis-catalog-grid" id="imoveisGrid">
+        
+        <!-- Imóvel 1 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-1" data-region="praia-do-morro">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1593696140826-c58b021acf8b?auto=format&fit=crop&q=80&w=800" alt="Flat Luxo na Praia do Morro" loading="lazy">
+            <span class="imovel-card__badge">Superhost</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Flat Luxo" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Praia do Morro · Guarapari</div>
+            <h2 class="imovel-card__name">Flat Luxo · Vista Mar</h2>
+            <div class="imovel-card__specs">
+              <span>2 quartos</span> · <span>4 hóspedes</span> · <span>Wi-Fi 500MB</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.9</span>
+                <span class="imovel-card__reviews">(42 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 350</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 2 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-2" data-region="enseada-azul">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800" alt="Cobertura Premium na Enseada Azul" loading="lazy">
+            <span class="imovel-card__badge">Superhost</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Cobertura Premium" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Enseada Azul · Guarapari</div>
+            <h2 class="imovel-card__name">Cobertura Premium · Piscina</h2>
+            <div class="imovel-card__specs">
+              <span>3 quartos</span> · <span>8 hóspedes</span> · <span>Piscina Privativa</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.8</span>
+                <span class="imovel-card__reviews">(38 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 580</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 3 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-3" data-region="centro">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800" alt="Studio Design no Centro" loading="lazy">
+            <span class="imovel-card__badge">Novo</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Studio Design" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Centro · Guarapari</div>
+            <h2 class="imovel-card__name">Studio Design Japandi</h2>
+            <div class="imovel-card__specs">
+              <span>1 quarto</span> · <span>2 hóspedes</span> · <span>Acabamento Nobre</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>5.0</span>
+                <span class="imovel-card__reviews">(19 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 220</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 4 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-1" data-region="meaipe">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800" alt="Apartamento Vista Mar em Meaípe" loading="lazy">
+            <span class="imovel-card__badge">Superhost</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Apartamento Vista Mar" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Meaípe · Guarapari</div>
+            <h2 class="imovel-card__name">Ap Vista Mar · Pé na Areia</h2>
+            <div class="imovel-card__specs">
+              <span>2 quartos</span> · <span>5 hóspedes</span> · <span>Frente ao Mar</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.9</span>
+                <span class="imovel-card__reviews">(56 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 420</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 5 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-2" data-region="praia-do-morro">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" alt="Flat Família na Praia do Morro" loading="lazy">
+            <button class="imovel-card__favorite" aria-label="Favoritar Flat Família" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Praia do Morro · Guarapari</div>
+            <h2 class="imovel-card__name">Flat Família · Varanda Gourmet</h2>
+            <div class="imovel-card__specs">
+              <span>3 quartos</span> · <span>6 hóspedes</span> · <span>Churrasqueira</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.7</span>
+                <span class="imovel-card__reviews">(27 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 480</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 6 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-3" data-region="peracanga">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&q=80&w=800" alt="Loft Aconchegante em Peracanga" loading="lazy">
+            <span class="imovel-card__badge">Destaque</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Loft Aconchegante" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Peracanga · Guarapari</div>
+            <h2 class="imovel-card__name">Loft Aconchegante · Design</h2>
+            <div class="imovel-card__specs">
+              <span>1 quarto</span> · <span>2 hóspedes</span> · <span>Climatizado</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.8</span>
+                <span class="imovel-card__reviews">(31 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 280</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 7 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-1" data-region="enseada-azul">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&q=80&w=800" alt="Mansão Beira-Mar na Enseada Azul" loading="lazy">
+            <span class="imovel-card__badge">Coleção Privada</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Mansão Beira-Mar" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Enseada Azul · Guarapari</div>
+            <h2 class="imovel-card__name">Mansão Beira-Mar · Exclusiva</h2>
+            <div class="imovel-card__specs">
+              <span>4 suítes</span> · <span>10 hóspedes</span> · <span>Acesso à Praia</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>5.0</span>
+                <span class="imovel-card__reviews">(15 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 1.200</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 8 -->
+        <article class="imovel-card imovel-card--catalog reveal reveal-delay-2" data-region="centro">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&q=80&w=800" alt="Studio Solarium no Centro" loading="lazy">
+            <span class="imovel-card__badge">Novo</span>
+            <button class="imovel-card__favorite" aria-label="Favoritar Studio Solarium" onclick="this.classList.toggle('active'); event.preventDefault();">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="imovel-card__info">
+            <div class="imovel-card__location">Centro · Guarapari</div>
+            <h2 class="imovel-card__name">Studio Solarium · Arejado</h2>
+            <div class="imovel-card__specs">
+              <span>1 quarto</span> · <span>2 hóspedes</span> · <span>Próximo à Orla</span>
+            </div>
+            <div class="imovel-card__meta">
+              <div class="imovel-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>4.9</span>
+                <span class="imovel-card__reviews">(12 avaliações)</span>
+              </div>
+              <div class="imovel-card__price"><strong>R$ 240</strong> / noite</div>
+            </div>
+            <div class="imovel-card__action">
+              <a href="https://www.airbnb.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn--airbnb btn--full">
+                <span>Ver no Airbnb</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Guest Differentials section inside properties page -->
+  <section class="section section--warm section--imoveis-diferenciais">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">A Experiência Locus</span>
+        <h2 class="section-title">Muito mais que uma hospedagem.</h2>
+        <p class="section-subtitle">Cada detalhe foi pensado para transformar sua visita a Guarapari em uma memória inesquecível.</p>
+      </div>
+
+      <div class="diferenciais-grid">
+        <div class="diferencial-card reveal reveal-delay-1">
+          <div class="diferencial-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13ZM4 19.5v2h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="diferencial-card__title">Manual do Hóspede</h3>
+          <p class="diferencial-card__desc">Guia digital completo com dicas locais exclusivas, melhores praias e gastronomia secreta.</p>
+        </div>
+
+        <div class="diferencial-card reveal reveal-delay-2">
+          <div class="diferencial-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="diferencial-card__title">Datas Especiais</h3>
+          <p class="diferencial-card__desc">Decorações sob medida para aniversários, pedidos de casamento e noites românticas.</p>
+        </div>
+
+        <div class="diferencial-card reveal reveal-delay-3">
+          <div class="diferencial-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M16.24 7.76L10.5 10.5L7.76 16.24L13.5 13.5L16.24 7.76Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="diferencial-card__title">Pacote de Passeios</h3>
+          <p class="diferencial-card__desc">Parcerias exclusivas para passeios de barco, mergulho e experiências gastronômicas.</p>
+        </div>
+
+        <div class="diferencial-card reveal reveal-delay-4">
+          <div class="diferencial-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 22V12h6v10" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 16.5L10.5 18L15 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="diferencial-card__title">Curadoria Rigorosa</h3>
+          <p class="diferencial-card__desc">Cada imóvel atende aos critérios estéticos e operacionais mais exigentes do litoral capixaba.</p>
+        </div>
+      </div>
+
+      <div class="imoveis-concierge reveal reveal-delay-2">
+        <div class="imoveis-concierge__card">
+          <div class="imoveis-concierge__content">
+            <span class="section-label">Atendimento Exclusivo</span>
+            <h3 class="imoveis-concierge__title">Precisa de ajuda para escolher seu refúgio?</h3>
+            <p class="imoveis-concierge__text">Nosso concierge está disponível para indicar a melhor opção conforme as datas da sua viagem e o tamanho da sua família.</p>
+          </div>
+          <a href="https://wa.me/5527999999999?text=Ol%C3%A1%21+Gostaria+de+ajuda+para+escolher+uma+acomoda%C3%A7%C3%A3o+na+Locus." target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <span>Falar com Concierge no WhatsApp</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <svg class="footer__logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 8 L20 18 M16 14 L20 18 L24 14 M17 20 C17 20 14 22 14 25 C14 28.3 16.7 31 20 31 C23.3 31 26 28.3 26 25 C26 22 23 20 23 20 L17 20 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="footer__brand-name">Locus Gestão Imobiliária</span>
+        <p class="footer__tagline">Guarapari · ES</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Navegação</h4>
+          <a href="index.html#quem-somos">Quem Somos</a>
+          <a href="index.html#servicos">Serviços</a>
+          <a href="index.html#depoimentos">Depoimentos</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Para Você</h4>
+          <a href="imoveis.html">Coleção de Imóveis</a>
+          <a href="index.html#parceiros">Parceiros</a>
+          <a href="index.html#contato">Avalie seu Imóvel</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Contato</h4>
+          <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://instagram.com/locusgestao" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="mailto:contato@locusgestao.com.br">E-mail</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Locus Gestão Imobiliária. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5527999999999" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
